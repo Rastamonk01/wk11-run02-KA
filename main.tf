@@ -9,9 +9,9 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "terraform-state-aaronmcd"
-    key          = "actions/state"
-    region       = "us-east-2"
+    bucket       = "seir-tfstate-160928622539-chewbacca01"
+    key          = "wk11/run02/terraform.tfstate"
+    region       = "eu-west-1"
     use_lockfile = true
     encrypt      = true
   }
@@ -30,3 +30,5 @@ resource "aws_vpc" "example" {
     "Name" = "tf-actions-vpc"
   }
 }
+
+# 
